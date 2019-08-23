@@ -2,11 +2,13 @@
 
 A Faculdade Salesiana Maria Auxiliadora precisa de um novo sistema de matrículas de alunos na qual deve estar integrado com um sistema catraca biométrica, assim, possa monitorar a presença dos alunos no ambiente educacional. O sistema irá cadastrar informações básicas do aluno para realização da matrícula, onde o mesmo passará por uma análise superficial da estrutura de dados pertinentes a informações. Após isso, um login de acesso será disponibilizado ao aluno para que possa realizar registros em cursos disponibilizados.
 
-A aplicação de matrícula do aluno deverá registrar dados biométricos (PENSAR EM ALTERNATIVAS DE HARDWARE) do aluno matriculado, onde o mesmo tem como uma informação obrigatória. Além disso, o sistema de catraca ira controlar a entrada e saída de alunos, professores e profissionais no ambiente institucional. Enquanto o aluno estiver presente na instituição, ele receberá presença nas aulas matriculadas naquele dia e horário. Durante o uso da catraca, o hardware emitirá alertas para o usuário através dos LEDs. Logo:
+A aplicação de matrícula do aluno deverá registrar dados biométricos (PENSAR EM ALTERNATIVAS DE HARDWARE) do aluno matriculado, onde o mesmo tem como uma informação obrigatória. Além disso, o sistema de catraca irá controlar a entrada e saída de alunos, professores e profissionais no ambiente institucional. Enquanto o aluno estiver presente na instituição, ele receberá presença nas aulas matriculadas naquele dia e horário. Durante o uso da catraca, o hardware emitirá alertas para o usuário através dos LEDs. Logo:
 
 * Verde: Aluno ativo
 * Amarelo: Aluno inativo
 * Vermelho: Aluno não cadastrado
+
+O sistema de matrícula de alunos deve conter uma logística essencial para efetivação da mesma. A princípio o aluno deve estar registrado na instituição através de um profissional, onde o mesmo ira selecionar a graduação do aluno. Posteriormente, o aluno deverá encontrar selecionar cursos disponíveis a sua graduação e nível de conhecimento. Assim, a matrícula é efetivada após o aluno concluir todo o processo, uma grade de horários é disponibilizada, bem como um calendário acadêmico, contendo abertura e fechamento do período semestral da instituição. Neste calendário, será levado em conta feriados, recessos e faltas do professores. Em fim, no final de cada semestre, um relatório é emitido informando a aprovação ou não aprovação do aluno através da presença, que deve ser no mínimo de 75% das aulas.
 
 Assim como o sistema de matricula dos alunos, a aplicação de controle deve ser desenvolvida usando recursos Web, com login de acesso de segurança para usuários (Funcionário) específicos dentro do sistema. O sistema irá emitir relatórios pertinentes aos acessos capturados pela catraca.
 
